@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KPSS Cepte - Gizlilik Politikası</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #4f46e5;
+      --accent-soft: #eef2ff;
+      --border: #e2e8f0;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f172a;
+        --card: #1e293b;
+        --text: #f1f5f9;
+        --muted: #cbd5e1;
+        --accent: #818cf8;
+        --accent-soft: rgba(99, 102, 241, 0.16);
+        --border: #334155;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 24px 16px 48px;
+    }
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+    }
+    .header {
+      background: linear-gradient(135deg, #4f46e5, #7c3aed);
+      color: #ffffff;
+      border-radius: 20px;
+      padding: 28px 24px;
+      margin-bottom: 20px;
+      box-shadow: 0 10px 30px rgba(79, 70, 229, 0.2);
+    }
+    .header h1 {
+      margin: 0 0 6px;
+      font-size: 1.75rem;
+      font-weight: 800;
+    }
+    .header p {
+      margin: 0;
+      opacity: 0.92;
+      font-size: 0.95rem;
+    }
+    .meta {
+      display: inline-block;
+      margin-top: 12px;
+      background: rgba(255, 255, 255, 0.18);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 600;
+    }
+    .section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px 22px;
+      margin-bottom: 16px;
+    }
+    .section h2 {
+      margin: 0 0 10px;
+      font-size: 1.12rem;
+      color: var(--accent);
+    }
+    .section p, .section li {
+      color: var(--muted);
+      font-size: 0.96rem;
+    }
+    ul {
+      margin: 8px 0 0;
+      padding-left: 20px;
+    }
+    li { margin-bottom: 8px; }
+    .contact-box {
+      background: var(--accent-soft);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px 18px;
+      margin-top: 10px;
+    }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+    }
+    a:hover { text-decoration: underline; }
+    footer {
+      text-align: center;
+      margin-top: 28px;
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>KPSS Cepte Gizlilik Politikası</h1>
+      <p>Paket Adı: <strong>com.kpss.ceptetr</strong></p>
+      <div class="meta">Son Güncelleme: 27 Kasım 2026</div>
+    </div>
+
+    <div class="section">
+      <h2>1. Genel Bakış</h2>
+      <p>
+        KPSS Cepte olarak kullanıcılarımızın gizliliğine önem veriyoruz. Bu Gizlilik Politikası,
+        <strong>KPSS Cepte</strong> mobil uygulamasını kullanırken hangi verilerin işlendiğini, nasıl saklandığını
+        ve haklarınızın neler olduğunu şeffaf biçimde açıklar.
+      </p>
+    </div>
+
+    <div class="section">
+      <h2>2. Firebase Authentication ve Cloud Firestore Verileri</h2>
+      <ul>
+        <li><strong>Hesap ve Oturum Bilgileri:</strong> Uygulamaya Google hesabınız ile giriş yaptığınızda Firebase Authentication aracılığıyla kullanıcı kimliğiniz (UID), ad-soyad, e-posta adresi ve profil fotoğrafı bağlantısı oturum doğrulama ve bulut eşitleme amacıyla işlenir.</li>
+        <li><strong>Bulut Senkronizasyonu:</strong> Hesabınıza bağlı çalışma ilerlemeniz, Zirve Rotası aşamalarınız, PRO / süreli kilit durumunuz ve düello istatistikleriniz cihaz değişiminde veri kaybını önlemek için Google Cloud Firestore üzerinde saklanır.</li>
+        <li><strong>İçerik Hata Bildirimleri:</strong> Uygulama içinden soru veya konu hatası bildirdiğinizde ilgili içerik kimliği, hata açıklaması, uygulama sürümü ve kullanıcı UID bilginiz inceleme amacıyla Firestore'a iletilir.</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2>3. Google Play Billing (Abonelik ve Satın Alma Durumu)</h2>
+      <ul>
+        <li><strong>PRO Abonelikler ve Jeton Paketleri:</strong> Aylık/Yıllık PRO abonelikleri ile tüketilebilir jeton paketlerinin satın alma, onaylama (acknowledge/consume) ve geri yükleme (Restore Purchases) işlemleri tamamen <strong>Google Play Faturalandırma (Billing)</strong> altyapısı üzerinden yürütülür.</li>
+        <li><strong>Ödeme Bilgisi Güvenliği:</strong> Kredi kartı, banka kartı veya fatura bilgileriniz KPSS Cepte sunucuları tarafından kesinlikle görülmez, işlenmez veya saklanmaz. Uygulama yalnızca Google Play'den dönen aktif abonelik/satın alma durumunu doğrular.</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2>4. Yerel Çalışma, Jeton ve Düello Verileri</h2>
+      <ul>
+        <li><strong>Yerel Çalışma Kayıtları:</strong> Çözdüğünüz test ve deneme sonuçları, doğru/yanlış/boş sayıları, net hesaplamaları, favori sorular, yanlış soru havuzu, Pomodoro odaklanma süreleri ve tema/erişilebilirlik tercihleri cihazınızdaki yerel Room (SQLite) veritabanı ve SharedPreferences üzerinde tutulur.</li>
+        <li><strong>Jeton ve Süreli Kilitler:</strong> Cüzdan jeton bakiyeniz, 24 saatlik/30 günlük içerik açma süreleriniz, günlük ödüllü reklam haklarınız ve tek kullanımlık promosyon kodu geçmişiniz kötüye kullanımı önlemek ve bakiye tutarlılığını sağlamak amacıyla işlenir.</li>
+        <li><strong>Online Düello Verileri:</strong> Çok oyunculu düello odaları, maç içi skorlar, haftalık ve toplam düello puanları, sıralama tabloları ve zaman aşımı/jeton iadesi durumları adil oyun ve liderlik takibi için işlenir.</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2>5. Üçüncü Taraf Hizmetler</h2>
+      <p>Uygulama temel işlevlerini sunabilmek için aşağıdaki güvenilir Google servislerini kullanır:</p>
+      <ul>
+        <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Play Services &amp; Google Play Billing Gizlilik Politikası</a></li>
+        <li><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Firebase Authentication &amp; Cloud Firestore Gizlilik ve Güvenlik Politikası</a></li>
+        <li><a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener noreferrer">Google AdMob Gizlilik Bilgileri</a></li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2>6. Veri Saklama, Sıfırlama ve Silme Haklarınız</h2>
+      <ul>
+        <li>Kişisel verileriniz hiçbir koşulda üçüncü taraflara satılmaz veya kiralanmaz.</li>
+        <li>Uygulama içindeki <strong>Ayarlar &gt; Tüm İlerlemeyi Sıfırla</strong> bölümünden cihazınızdaki yerel çalışma geçmişinizi istediğiniz zaman temizleyebilirsiniz.</li>
+        <li>Hesabınıza bağlı tüm bulut verilerinin kalıcı olarak silinmesini talep etmek için aşağıdaki iletişim e-posta adresi üzerinden bize ulaşabilirsiniz.</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2>7. İletişim</h2>
+      <p>Gizlilik politikası, veri silme talepleri veya destek konuları için bizimle iletişime geçebilirsiniz:</p>
+      <div class="contact-box">
+        <strong>E-posta:</strong> <a href="mailto:kpsscepte0@gmail.com">kpsscepte0@gmail.com</a><br />
+        <strong>Uygulama:</strong> KPSS Cepte (<code>com.kpss.ceptetr</code>)
+      </div>
+    </div>
+
+    <footer>
+      &copy; 2026 KPSS Cepte. Tüm hakları saklıdır.
+    </footer>
+  </div>
+</body>
+</html>
